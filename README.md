@@ -1,0 +1,1 @@
+Typst presentation made for [Colorado School of Mines ACM chapter](https://github.com/ColoradoSchoolOfMines/) in collaboration with [@sumnerevans](https://github.com/sumnerevans) and [@Kylo33](https://github.com/Kylo33)
