@@ -98,7 +98,7 @@
     [
       $ integral _a ^b (lambda x^2)/(3pi + 7) sqrt(sin theta) dif x $
     ],
-    image("word-interface-screenshot.png", height: 150pt),
+    image("images/word-interface-screenshot.png", height: 150pt),
     [
       #set text(size: 18pt)
       ```typst
